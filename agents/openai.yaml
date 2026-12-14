@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI3D2000s"
+  short_description: "Write consistent PS2-era 3D image prompts"
+  default_prompt: "Use $ai3d2000s to write a 3:1 banner prompt for a tiny orange ferry under a purple dusk sky."

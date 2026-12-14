@@ -1,0 +1,10 @@
+# Local design references and generated outputs
+/references/style-anchors/
+/private/
+/outputs/
+*.zip
+*.skill
+.env
+.env.*
+.DS_Store
+Thumbs.db
