@@ -1,4 +1,4 @@
-# AI3D2000s
+# 3D-retro-ps2
 
 [English](#english) · [Contoh hasil / Sample output](#sample-output) · [MIT](LICENSE)
 
@@ -8,37 +8,37 @@ Skill ini menulis **prompt bahasa Inggris** dengan penjelasan dalam bahasa yang 
 
 ## Instalasi di Codex
 
-1. Ekstrak ZIP. Berkas `.skill` berisi folder yang sama dan bisa dibuka sebagai ZIP. Jika folder hasil unduhan bernama `ai3d2000s-main`, ubah namanya menjadi `ai3d2000s`.
+1. Ekstrak ZIP. Berkas `.skill` berisi folder yang sama dan bisa dibuka sebagai ZIP. Jika folder hasil unduhan bernama `3D-retro-ps2-main`, ubah namanya menjadi `3d-retro-ps2`.
 2. Salin seluruh folder ke **salah satu** lokasi berikut. Jika sudah ada versi pribadi, simpan cadangannya sebelum mengganti folder.
 
    | Cakupan | Lokasi akhir |
    | --- | --- |
-   | Satu proyek | `.agents/skills/ai3d2000s/SKILL.md` di dalam proyek |
-   | Semua proyek di Windows | `%USERPROFILE%\.agents\skills\ai3d2000s\SKILL.md` |
-   | Semua proyek di macOS atau Linux | `~/.agents/skills/ai3d2000s/SKILL.md` |
+   | Satu proyek | `.agents/skills/3d-retro-ps2/SKILL.md` di dalam proyek |
+   | Semua proyek di Windows | `%USERPROFILE%\.agents\skills\3d-retro-ps2\SKILL.md` |
+   | Semua proyek di macOS atau Linux | `~/.agents/skills/3d-retro-ps2/SKILL.md` |
 
-3. Pastikan folder `references` dan `agents` berada di sebelah `SKILL.md`. Panggil `$ai3d2000s`. Jika belum muncul, mulai ulang Codex. Lihat [panduan skill Codex](https://developers.openai.com/codex/skills/).
+3. Pastikan folder `references` dan `agents` berada di sebelah `SKILL.md`. Panggil `$3d-retro-ps2`. Jika belum muncul, mulai ulang Codex. Lihat [panduan skill Codex](https://developers.openai.com/codex/skills/).
 
 ## Coba langsung
 
 ```text
-$ai3d2000s Buat banner 3:1. Kapal feri oranye kecil di danau saat senja ungu. Tanpa blur.
+$3d-retro-ps2 Buat banner 3:1. Kapal feri oranye kecil di danau saat senja ungu. Tanpa blur.
 ```
 
 ```text
-$ai3d2000s Buat PFP berang-berang hijau toska dengan syal kuning. Ekspresinya tenang.
+$3d-retro-ps2 Buat PFP berang-berang hijau toska dengan syal kuning. Ekspresinya tenang.
 ```
 
 Untuk membuat seri, sertakan tampak seluruh badan karakter atau deskripsi yang ingin dipertahankan. Konfirmasi **Kunci Karakter** sekali, lalu minta adegan berikutnya di percakapan yang sama. Anda juga bisa menyimpan kartu itu dan menempelkannya ke percakapan baru. Gambar gaya bersifat opsional dan dapat dilampirkan sendiri.
 
 ## English
 
-AI3D2000s writes copy-ready English image prompts for PS2-era illustrations, meme panels, banners and avatars. It keeps recurring subjects consistent while varying the shot. The default look pairs smooth mid-poly characters with painted low-poly environments, strong bloom, distant haze and blurred edges.
+3D-retro-ps2 writes copy-ready English image prompts for PS2-era illustrations, meme panels, banners and avatars. It keeps recurring subjects consistent while varying the shot. The default look pairs smooth mid-poly characters with painted low-poly environments, strong bloom, distant haze and blurred edges.
 
-Extract the ZIP and place the entire `ai3d2000s` folder inside your project's `.agents/skills/` or your home directory's `.agents/skills/`. Pick one location. Keep [SKILL.md](SKILL.md), `agents/` and `references/` together. Restart Codex if the skill does not appear. See the [Codex skills guide](https://developers.openai.com/codex/skills/).
+Extract the ZIP. Rename the GitHub download folder from `3D-retro-ps2-main` to `3d-retro-ps2` if needed. Place the entire `3d-retro-ps2` folder inside your project's `.agents/skills/` or your home directory's `.agents/skills/`. Pick one location. Keep [SKILL.md](SKILL.md), `agents/` and `references/` together. Restart Codex if the skill does not appear. See the [Codex skills guide](https://developers.openai.com/codex/skills/).
 
 ```text
-$ai3d2000s Write a 3:1 banner prompt for a small orange ferry on a lake at purple dusk. Keep the background sharp.
+$3d-retro-ps2 Write a 3:1 banner prompt for a small orange ferry on a lake at purple dusk. Keep the background sharp.
 ```
 
 Paste the returned prompt into your image generator. For a series, approve a character card once and reuse it across shots. You can supply your own design and style images separately. No bundled images or model-specific credentials are required.
@@ -65,4 +65,4 @@ Start with [the main workflow](SKILL.md). Focus changes on [characters](referenc
 
 ## License
 
-[MIT License](LICENSE) · Copyright © 2026 AI3D2000s contributors.
+[MIT License](LICENSE) · Copyright © 2026 3D-retro-ps2 contributors.

@@ -1,10 +1,10 @@
 ---
-name: ai3d2000s
-description: "Write consistent PS2-era 3D image prompts for illustrations, memes, banners, profile pictures and screenshot reinterpretations. Use for ai3d2000s, RenderWare-style prompts or requests like 'buat prompt gaya game PS2'."
+name: 3d-retro-ps2
+description: "Write consistent PS2-era 3D image prompts for illustrations, memes, banners, profile pictures and screenshot reinterpretations. Use for 3D-retro-ps2, RenderWare-style prompts or requests like 'buat prompt gaya game PS2'."
 license: MIT
 ---
 
-# AI3D2000s
+# 3D-retro-ps2
 
 Write a self-contained English image prompt for each idea. Explain the choices briefly in the user's language. Keep the same character design and late-PS2 visual style across a series. Use these defaults unless the user gives a different direction.
 
